@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-30T13:57:12 IST" name="ParallelSuite" finished-at="2025-09-30T13:58:23 IST" duration-ms="71699">
+    <groups>
+    </groups>
+    <test started-at="2025-09-30T13:57:12 IST" name="ChromeTest" finished-at="2025-09-30T13:58:02 IST" duration-ms="49897">
+      <class name="com.SDETL1StockData.Tests.StockPageTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@5c671d7f]" started-at="2025-09-30T13:57:12 IST" name="setUp" finished-at="2025-09-30T13:57:17 IST" duration-ms="4401" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="CloseModal()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@5c671d7f]" started-at="2025-09-30T13:57:17 IST" name="CloseModal" finished-at="2025-09-30T13:57:24 IST" duration-ms="7397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseModal -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@5c671d7f]" started-at="2025-09-30T13:57:25 IST" name="tearDown" finished-at="2025-09-30T13:57:26 IST" duration-ms="1018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@5c671d7f]" started-at="2025-09-30T13:57:26 IST" name="setUp" finished-at="2025-09-30T13:57:29 IST" duration-ms="3175" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyHistoricData()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@5c671d7f]" started-at="2025-09-30T13:57:29 IST" name="verifyHistoricData" finished-at="2025-09-30T13:57:41 IST" duration-ms="11808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHistoricData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@5c671d7f]" started-at="2025-09-30T13:57:41 IST" name="tearDown" finished-at="2025-09-30T13:57:42 IST" duration-ms="522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@5c671d7f]" started-at="2025-09-30T13:57:42 IST" name="setUp" finished-at="2025-09-30T13:57:45 IST" duration-ms="3552" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyStockPrice()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@5c671d7f]" started-at="2025-09-30T13:57:45 IST" name="verifyStockPrice" finished-at="2025-09-30T13:57:50 IST" duration-ms="5192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStockPrice -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@5c671d7f]" started-at="2025-09-30T13:57:51 IST" name="tearDown" finished-at="2025-09-30T13:57:51 IST" duration-ms="357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@5c671d7f]" started-at="2025-09-30T13:57:51 IST" name="setUp" finished-at="2025-09-30T13:57:54 IST" duration-ms="3106" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyStocksearch()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@5c671d7f]" started-at="2025-09-30T13:57:54 IST" name="verifyStocksearch" finished-at="2025-09-30T13:57:59 IST" duration-ms="5031" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStocksearch -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@5c671d7f]" started-at="2025-09-30T13:58:00 IST" name="tearDown" finished-at="2025-09-30T13:58:02 IST" duration-ms="1433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.SDETL1StockData.Tests.StockPageTest -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2025-09-30T13:57:12 IST" name="FirefoxTest" finished-at="2025-09-30T13:58:23 IST" duration-ms="71699">
+      <class name="com.SDETL1StockData.Tests.StockPageTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@7e9131d5]" started-at="2025-09-30T13:57:12 IST" name="setUp" finished-at="2025-09-30T13:57:24 IST" duration-ms="11881" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="CloseModal()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@7e9131d5]" started-at="2025-09-30T13:57:24 IST" name="CloseModal" finished-at="2025-09-30T13:57:31 IST" duration-ms="7117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseModal -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@7e9131d5]" started-at="2025-09-30T13:57:32 IST" name="tearDown" finished-at="2025-09-30T13:57:34 IST" duration-ms="2399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@7e9131d5]" started-at="2025-09-30T13:57:34 IST" name="setUp" finished-at="2025-09-30T13:57:42 IST" duration-ms="7501" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyHistoricData()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@7e9131d5]" started-at="2025-09-30T13:57:42 IST" name="verifyHistoricData" finished-at="2025-09-30T13:57:51 IST" duration-ms="9019" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHistoricData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@7e9131d5]" started-at="2025-09-30T13:57:51 IST" name="tearDown" finished-at="2025-09-30T13:57:53 IST" duration-ms="2776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@7e9131d5]" started-at="2025-09-30T13:57:53 IST" name="setUp" finished-at="2025-09-30T13:58:02 IST" duration-ms="8409" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyStockPrice()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@7e9131d5]" started-at="2025-09-30T13:58:02 IST" name="verifyStockPrice" finished-at="2025-09-30T13:58:06 IST" duration-ms="4277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStockPrice -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@7e9131d5]" started-at="2025-09-30T13:58:06 IST" name="tearDown" finished-at="2025-09-30T13:58:08 IST" duration-ms="2081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@7e9131d5]" started-at="2025-09-30T13:58:08 IST" name="setUp" finished-at="2025-09-30T13:58:14 IST" duration-ms="5952" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyStocksearch()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@7e9131d5]" started-at="2025-09-30T13:58:14 IST" name="verifyStocksearch" finished-at="2025-09-30T13:58:22 IST" duration-ms="7177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStocksearch -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.SDETL1StockData.Tests.StockPageTest@7e9131d5]" started-at="2025-09-30T13:58:22 IST" name="tearDown" finished-at="2025-09-30T13:58:23 IST" duration-ms="1716" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.SDETL1StockData.Tests.StockPageTest -->
+    </test> <!-- FirefoxTest -->
+  </suite> <!-- ParallelSuite -->
+</testng-results>
